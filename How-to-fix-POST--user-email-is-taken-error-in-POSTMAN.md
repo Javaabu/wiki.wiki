@@ -1,0 +1,1 @@
+add `return parent::handle($request, $next, ...$scopes);` to `App\Helpers\Passport\CheckClientCredentials`
