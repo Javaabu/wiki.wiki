@@ -1,0 +1,1 @@
+In `config/medialibrary.php` change `defaultFilesystem` to `default_filesystem`
