@@ -1,0 +1,10 @@
+- Difference between Collections and Eloquent query builder
+- Query builder is mutable
+- count() vs exists()
+- Select2 custom
+- Development workflow
+- Eager loading
+- Always create factories
+- Nested routes and customizing route parameters
+- Parsing carbon dates (setDateAttribute)
+- Sortable columns in index page table
