@@ -1,0 +1,8 @@
+- DELETE the default site
+- ALWAYS add SSL
+- Use a different DB and DB user for each app instance
+- Set the app name and app url in the .env file
+- Run npm and bower install
+- Set map api key and mail driver settings in the .env file
+- Update the deploy script
+- Have auto deploy enabled (if staging or development instance). Keep it DISABLED if in production.
