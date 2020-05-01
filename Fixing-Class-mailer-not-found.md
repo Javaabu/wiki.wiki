@@ -1,0 +1,1 @@
+If you are using `benwilkins/laravel-fcm-notification` on Laravel < 5.8, then use version 3.0.0 of the package. More info here https://github.com/benwilkins/laravel-fcm-notification/issues/42
