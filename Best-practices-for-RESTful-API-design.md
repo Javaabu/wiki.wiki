@@ -1,4 +1,4 @@
-# Url conventions for RESTful API resource routes
+## Url conventions for RESTful API resource routes
 Hint: replace `products` with plural form of your resource
 
 ```
@@ -23,6 +23,6 @@ GET /products/:product_id/categories/:category_id
 
 
 
-# Helpful reading
+## Helpful reading
 - https://restfulapi.net/resource-naming/
 - https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
