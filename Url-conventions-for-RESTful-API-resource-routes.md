@@ -10,7 +10,9 @@ DELETE /products/:id (delete a resource)
 
 - For resources with multiple words in their name, use slug case separated by - (eg: `product-categories`)
 - For nested resources, use the same convention as above, but with the parent resource prefixed.
-- GET requests should not have any side-effectts, i.e, it should not be used to update or store anything
+- GET requests should only be used for reading resources, it should not have any side-effectts, i.e, it should not be used to update or store anything
+- For creating new resources, use POST
+- For updating an existing resource, use PUT or PATCH
 - For POST/PUT/PATCH requests, the response should include the updated resource
 
 eg:
