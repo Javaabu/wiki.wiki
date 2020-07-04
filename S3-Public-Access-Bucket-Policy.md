@@ -1,3 +1,6 @@
+## Bucket Policy
+Enable public read access and add the following policy to the bucket. Replace `bucket_name` with the actual bucket name.
+
 ```
 {
     "Version": "2008-10-17",
