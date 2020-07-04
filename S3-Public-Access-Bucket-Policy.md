@@ -17,7 +17,7 @@
 
 ## IAM User Policy
 
-The following permissions are required for an IAM user to upload to an S3 Bucket
+The following permissions are required for an IAM user to upload to an S3 Bucket. Limit the bucket permissions only to the required bucket and for object permissions, allow for any object.
 - s3:ListBucket
 - s3:GetBucketLocation
 - s3:PutObject
