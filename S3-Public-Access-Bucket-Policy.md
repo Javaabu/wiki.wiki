@@ -25,3 +25,12 @@ The following permissions are required for an IAM user to upload to an S3 Bucket
 - s3:GetObject
 - s3:GetObjectAcl
 - s3:DeleteObject
+
+
+## Required Details
+```
+AWS_ACCESS_KEY_ID=
+AWS_SECRET_ACCESS_KEY=
+AWS_DEFAULT_REGION=
+AWS_BUCKET=
+```
