@@ -20,9 +20,9 @@ WKHTML_IMG_BINARY="/usr/local/bin/wkhtmltoimage"
 ```
 
 ## Thaana Rendering for Documents
-To enable thaana support for rendered documents, download the 0.13 alpha version of wkhtmltopdf from https://wkhtmltopdf.org/downloads.html
+To enable thaana support for rendered documents, download the 0.13 alpha version of wkhtmltopdf from https://github.com/wkhtmltopdf/obsolete-downloads/releases/tag/0.13.0-alpha
 ```
-wget https://bitbucket.org/wkhtmltopdf/wkhtmltopdf/downloads/wkhtmltox-0.13.0-alpha-7b36694_linux-trusty-amd64.deb
+wget https://github.com/wkhtmltopdf/obsolete-downloads/releases/download/0.13.0-alpha/wkhtmltox-0.13.0-alpha-7b36694_linux-trusty-amd64.deb
 ```
 
 You also need to install `libicu52`, which is a dependency for the alpha version of wkhtmltopdf. If you are running Ubuntu 16.04 (Xenial) or later, make sure to add the following to your sources list at `/etc/apt/sources.list`
