@@ -41,7 +41,6 @@ Run the following commands to install `libicu52`
 
 ```
 sudo apt-get update
-sudo apt-get upgrade -y
 sudo apt-get install libicu52
 ```
 
