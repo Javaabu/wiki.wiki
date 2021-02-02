@@ -44,6 +44,8 @@ sudo apt-get update
 sudo apt-get install libicu52
 ```
 
+If you have trouble installing libpng12-0 on Ubuntu 19/20, then refer to this comment https://askubuntu.com/a/1306248
+
 Once successfully installed, install the wkhtmltopdf alpha package downloaded earlier
 ```
 sudo dpkg -i wkhtmltox-0.13.0-alpha-7b36694_linux-trusty-amd64.deb
