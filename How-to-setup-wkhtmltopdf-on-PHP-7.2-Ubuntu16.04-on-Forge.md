@@ -12,7 +12,7 @@ rm wkhtmltox_0.12.6-1.focal_amd64.deb
 
 Install wkhtmltopdf from https://wkhtmltopdf.org/downloads.html. Use Ubuntu16 amd64 version.
 ```
-wget https://downloads.wkhtmltopdf.org/0.12/0.12.5/wkhtmltox_0.12.5-1.xenial_amd64.deb
+wget https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.5/wkhtmltox_0.12.5-1.xenial_amd64.deb
 sudo dpkg -i wkhtmltox_0.12.5-1.xenial_amd64.deb
 sudo apt-get install -f
 rm wkhtmltox_0.12.5-1.xenial_amd64.deb
