@@ -17,7 +17,15 @@ sudo dpkg -i wkhtmltox_0.12.5-1.xenial_amd64.deb
 sudo apt-get install -f
 rm wkhtmltox_0.12.5-1.xenial_amd64.deb
 ```
-If you're required to install `libpng12-0`, follow the instructions given here https://askubuntu.com/questions/840257/e-package-libpng12-0-has-no-installation-candidate-ubuntu-16-10-gnome
+
+If you're required to install `libpng12-0`, follow the instructions given here https://www.linuxuprising.com/2018/05/fix-libpng12-0-missing-in-ubuntu-1804.html
+
+```bash
+wget https://launchpad.net/~ubuntu-security/+archive/ubuntu/ppa/+build/15108504/+files/libpng12-0_1.2.54-1ubuntu1.1_amd64.deb
+sudo dpkg -i libpng12-0_1.2.54-1ubuntu1.1_amd64.deb
+sudo apt install xfonts-75dpi xfonts-base
+sudo apt --fix-broken install
+```
 
 Install any required dependencies if prompted.
 
