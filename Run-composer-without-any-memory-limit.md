@@ -1,2 +1,4 @@
-` COMPOSER_MEMORY_LIMIT=-1 composer  require laravel-notification-channels/fcm:~2.0
+
+Example
+` COMPOSER_MEMORY_LIMIT=-1 composer update
 `
