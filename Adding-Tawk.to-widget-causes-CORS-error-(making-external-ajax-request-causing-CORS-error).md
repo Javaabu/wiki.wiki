@@ -1,6 +1,6 @@
 Tried to integrate Tawk.to into NGOPortal. Basically had to copy widget script tag from their dashboard into the project and thats it, widget is loaded. But widget didn't load because browser didnt allow the website to send external ajax request to tawk.to due to CORS preflight error. 
 
-The error was in resource/app.js, where CSRF token is attached to the header of each outgoing request issued by the application. X-CSRF-TOKEN header was included in the request to Tawk.to and they didn't allow those header thats why the preflight request returned error. 
+The error was in resource/app.js, where CSRF token is attached to the header of each outgoing request issued by the application. X-CSRF-TOKEN header was included in the request to Tawk.to and they didn't allow that header thats why the preflight request returned error. 
 
 So solution was to check if the request is internal request, then attach the CSRF HTTP header, otherwise don't attach. Put this code at the top of resource/app.js
 
