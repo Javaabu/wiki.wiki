@@ -48,7 +48,6 @@ deb http://security.ubuntu.com/ubuntu trusty-security main
 Run the following commands to install `libicu52`
 
 ```
-sudo apt-get update
 sudo apt-get install libicu52
 ```
 
