@@ -9,6 +9,10 @@
 https://github.com/laravel/passport/issues/795
 
 ## For Laravel 5.5.x
+
+### Note:
+Laravel 5.5.50 breaks compatibility with passport 4.0.x-dev. Check this issue to see how to fix it https://github.com/laravel/passport/issues/1488
+
 Run
 ```bash
 composer require laravel/passport:4.0.x-dev
