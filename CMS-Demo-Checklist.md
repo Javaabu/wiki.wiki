@@ -1,6 +1,4 @@
-## Features
-
-### Downloads
+## Downloads / Default Post Types
 
 #### Index Page
 - Index Filters 
