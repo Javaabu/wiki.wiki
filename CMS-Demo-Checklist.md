@@ -32,6 +32,7 @@ Featured Image
 -- Mention that it would be available for later and for other posts
 -- Demonstrate selecting an existing image
 - Removing the featured image
+- Will show up when sharing in social media. For news and galleries, the featured image will show in the index page
 
 
 Tags
@@ -48,6 +49,7 @@ Categories
 
 Content Editor Blocks
 - Text Block
+-- Shift enter for new line in the same block
 -- Convert to, Bold, italic, link
 -- moving blocks up and down, removing blocks
 -- press tab to open block tuner
@@ -55,5 +57,40 @@ Content Editor Blocks
 - Heading Block
 -- Tune to H1-H6
 
+- Raw HTML
+
+- List
+-- Tune list type
+
+- Quote
+-- Qoute and Author
+
+- Table
+-- Adding columns and rows
+(cant remove columns and rows... limitation.. If you want more customizable tables then can use raw html)
+
+- Image
+-- Select from media library
+-- Enter title and caption
+-- Tuner can make image Left side with text, right side with text, page divider with text overlay, full width
+
+- Action Card
+-- For highlighting some content and/or link it to another page
+-- Side image, title, text, button url with custom text
+
+- Related Posts
+-- Title, can select which type of post and how many to show. Will use tags to determine relatedness. And if there are no related posts, it wont show
+
+- Embed Document
+-- Select document, give a title
+
+- Statistics
+-- Can select existing statistic
+-- Add new statistic from new page
+
+- Youtube Video Embed
+-- Paste youtube link in the editor and the player will embed
 
 
+Excerpt
+- Can write custom excerpt
