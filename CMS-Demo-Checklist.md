@@ -196,3 +196,8 @@ Edit
 - linking, can select post type and the post, or define custom link
 - have slide text and customize button text
  
+
+## Departments
+- hierarchical 
+
+## Menu Builder
