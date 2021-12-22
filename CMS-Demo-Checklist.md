@@ -1,3 +1,5 @@
+# Features
+
 ## Downloads / Default Post Types
 
 #### Index Page
@@ -173,7 +175,7 @@ Index
 Edit
 - name, contact details, social media usernames, profile information, photo
 
-###Executive types
+### Executive types
 - explain for example, board members, committees
 
 Edit 
