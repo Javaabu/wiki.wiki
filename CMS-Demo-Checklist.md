@@ -22,6 +22,7 @@ Publish
 - Published Date (if no published date, then defaults to current date and time. if its a future date then it will appear on the website after that time)
 - Status (can be published, rejected, pending, draft. if the user doesnt have right to publish then it will go to pending when they try to publish. if there are any pending items it will show the pending number of items in the sidebar for user who has the publish permission)
 - Quick action buttons to publish or save as draft. Save or update button will save it in the current state user has selected. Cancel will go to the index page
+- Mark as recently updated
 
 
 Featured Image
@@ -122,3 +123,23 @@ After saving, from top right action buttons;
 - Can set icon
 - Can add translation
 - Can set the order within the same hierarchical level
+
+
+Mention other post types would be similar. Highlight unique aspects of other post types.
+Unique aspects:
+- Announcements and Jobs
+-- expiry date, iulaan number (document number)
+
+- Publications
+-- featured image in the index 
+
+- Galleries
+-- Gallery types (video and photo)
+--- For photo, can select multiple images
+--- For video, can add youtube link
+
+
+## Pages
+- Explain that it is for static pages
+- Page templates, narrow and full-width
+-- For narrow template, can select menu that will be shown in the sidebar. This can be used to create like a custom section of the website. (demonstrate to them from their existing site, how this could be used)
