@@ -109,3 +109,16 @@ After saving, from top right action buttons;
 - can delete the post (will move to trash). 
 - Can check edit history log. Demonstrate a log, previous values and updated values
 - Preview button, shows a post on the website
+
+
+### Download Categories
+
+#### Index Page
+- Will be shown in hierarchal order
+
+#### Edit Page
+-  Name, slug
+- Can set parent category (Demo from the index, the heirarchy)
+- Can set icon
+- can add translation
+- Can set the order within the same hierarchical level
