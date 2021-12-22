@@ -101,3 +101,11 @@ Attaching Documents
 - Select multiple documents from media library
 - For translation can add separately
 - If there is only one document, it would be automatically embedded in the content
+
+Save using the quick publish buttons or the floating save button
+
+
+After saving, from top right action buttons;
+- can delete the post (will move to trash). 
+- Can check edit history log. Demonstrate a log, previous values and updated values
+- Preview button, shows a post on the website
