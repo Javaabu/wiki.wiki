@@ -85,12 +85,15 @@ Content Editor Blocks
 - Embed Document
 -- Select document, give a title
 
-- Statistics
--- Can select existing statistic
--- Add new statistic from new page
 
 - Youtube Video Embed
 -- Paste youtube link in the editor and the player will embed
+
+
+- Statistics
+-- Can select existing statistic
+-- Add new statistic from new page
+->> take a detour to the stats section (demonstrate the process of download the template and then uploading the data. mention that you can have multiple series for bar charts, line charts. for donut and pie chart, would only use the first series, if there are any other series those would be ignored. Demonstrate how to add translation during import) (after uploading, can also edit translation in the UI)
 
 
 Excerpt
