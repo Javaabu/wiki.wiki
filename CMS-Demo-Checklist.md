@@ -146,3 +146,13 @@ Unique aspects:
 - Explain that it is for static pages
 - Page templates, narrow and full-width
 -- For narrow template, can select menu that will be shown in the sidebar. This can be used to create like a custom section of the website. (demonstrate to them from their existing site, how this could be used)
+
+## Media Library
+Index View
+- Viewing uploaded media
+-- list view
+-- grid view
+Edit view
+- Editing media
+- translating media (translating the name, and description) (mention that those would be used when displaying attachments)
+- can see uploaded media details and who uploaded it
