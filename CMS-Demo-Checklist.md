@@ -156,3 +156,32 @@ Edit view
 - Editing media
 - translating media (translating the name, and description) (mention that those would be used when displaying attachments)
 - can see uploaded media details and who uploaded it
+
+## Staff
+Index
+- view all staff
+- filter by department
+Edit
+- name
+- contact details, designation, social media usernames
+- profile information (content) currently not being used
+- featured image for the photo
+- ordering, states which order the staff will be displayed under the department in the staff directory page (//todo: remove staff categories and add departments to the edit view)
+
+## Executives
+Index
+- filter by executive type
+
+Edit
+- name, contact details, social media usernames, profile information, photo
+
+###Executive types
+- explain for example, board members, committees
+
+Edit 
+- have name, description, slug, publish it.
+- add members to the type
+-- select an executive
+-- set the designation, appointed date, removed date
+-- drag and drop sorting
+-- add translation for designation when editing the translation for executive type
