@@ -94,3 +94,10 @@ Content Editor Blocks
 
 Excerpt
 - Can write custom excerpt
+- Will show up when sharing in social media. For news, the excerpt will show in the index page
+
+
+Attaching Documents
+- Select multiple documents from media library
+- For translation can add separately
+- If there is only one document, it would be automatically embedded in the content
