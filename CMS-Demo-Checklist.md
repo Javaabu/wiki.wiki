@@ -120,5 +120,5 @@ After saving, from top right action buttons;
 -  Name, slug
 - Can set parent category (Demo from the index, the heirarchy)
 - Can set icon
-- can add translation
+- Can add translation
 - Can set the order within the same hierarchical level
