@@ -193,4 +193,6 @@ Edit
 - title
 - featured image (recommended size)
 - can add published at date and expiry date (it will disappear after expiry date) or set it to never expire
+- linking, can select post type and the post, or define custom link
+- have slide text and customize button text
  
