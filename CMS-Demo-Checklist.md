@@ -185,3 +185,12 @@ Edit
 -- set the designation, appointed date, removed date
 -- drag and drop sorting
 -- add translation for designation when editing the translation for executive type
+
+## Slides
+- explain this is for the frontend homepage
+
+Edit
+- title
+- featured image (recommended size)
+- can add published at date and expiry date (it will disappear after expiry date) or set it to never expire
+ 
