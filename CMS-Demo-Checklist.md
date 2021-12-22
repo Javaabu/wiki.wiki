@@ -14,12 +14,46 @@
 #### Edit Page
 Title
 - Title
--- Editing Slug
+- Editing Slug
 
 Publish
 - Primary Language
 - Assign to Department (If user has right to edit all department stuff, they can select any department, otherwise they can only select their own departments, it all depends on the permissions) (It will show up in the departments page sorted, depending on the latest items)
 - Published Date (if no published date, then defaults to current date and time. if its a future date then it will appear on the website after that time)
 - Status (can be published, rejected, pending, draft. if the user doesnt have right to publish then it will go to pending when they try to publish. if there are any pending items it will show the pending number of items in the sidebar for user who has the publish permission)
-- Quick action buttons to publish or save as draft. Save or update button will save it in the current state user has selected. Cancel will go to the index page.
+- Quick action buttons to publish or save as draft. Save or update button will save it in the current state user has selected. Cancel will go to the index page
+
+
+Featured Image
 - Setting the featured image
+- Select the featured image
+- Media Library
+-- Upload image
+-- Mention that it would be available for later and for other posts
+-- Demonstrate selecting an existing image
+- Removing the featured image
+
+
+Tags
+- Write own tags
+- Existing tags will show up as suggestions and can select those
+- Explain that tags are used to determine related content.
+
+
+Categories
+- Can add new categories (if user has right to edit categories) (when a new one is added, it will be automatically selected)
+- Select categories, can select multiple
+- Filter categories
+
+
+Content Editor Blocks
+- Text Block
+-- Convert to, Bold, italic, link
+-- moving blocks up and down, removing blocks
+-- press tab to open block tuner
+
+- Heading Block
+-- Tune to H1-H6
+
+
+
