@@ -231,3 +231,6 @@ Edit page
 -- after selecting  a post type, you can select a specific post, start typing to get the post
 -- adding a link class that would be if you had some custom css and you wanted to customize the link style (hint: you can use bootstrap utility classes if they want)
 -- link target (can make it open for an external link like new tab etc.)
+
+- change menu items order (drap and drop, the arrows)
+- make menu item child of another menu item
