@@ -229,8 +229,9 @@ Edit page
 -- using custom url, in that case you need a custom title and a custom url (it could be a fully
 -- linking to a post type, so if post type is selected you get more options, and depending on the post type you can link it to the post index page (you have explain what the index page is, show in frontend. some post types dont have an index page so you cant link it)
 -- after selecting  a post type, you can select a specific post, start typing to get the post
+-- by adding post type, the title by default will be post title, otherwise add custom title
 -- adding a link class that would be if you had some custom css and you wanted to customize the link style (hint: you can use bootstrap utility classes if they want)
 -- link target (can make it open for an external link like new tab etc.)
-
+- editing stuff and removing
 - change menu items order (drap and drop, the arrows)
 - make menu item child of another menu item
