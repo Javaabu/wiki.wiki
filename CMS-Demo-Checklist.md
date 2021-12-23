@@ -1,5 +1,24 @@
 # Features
 
+## Departments
+- hierarchical (parent)
+-- organization chart will be generated depending on the order
+- order
+- icon
+
+
+## Users
+- Filters
+-- Locked out (if a user enters a password too many times [5 times by default] he will be locked out, status kari innaane locked out and can filter)
+--- To unlock them have to reset the password from the admin side, by someone who has the permission
+- Email verification (when new user, email has to be verified before he/she can log in the first time) (admin side can set verified as well) (If changing email, if you changing your own email, you have to verify your new email again, but if changing someone else's then email will be changed immediately)
+- Can assign role, to users with permission to assign role
+- Can assign department, by users with permission
+-- explain how department assigning works (if you have edit all permission for departments then you can edit all and see all, if you have edit own department then only edit your own dep stuff [other stuff like viewing, deleting, etc. depends on the permission set in the roles page of that role of the user])
+- Changing password
+-- if changing own pass, you have to enter your current pass as well. if for someone else, dont need to enter current just can enter new pass, and you'll be able to require them to enter new password in next login and email their password as well.
+
+
 ## Downloads / Default Post Types
 
 #### Index Page
@@ -195,9 +214,6 @@ Edit
 - can add published at date and expiry date (it will disappear after expiry date) or set it to never expire
 - linking, can select post type and the post, or define custom link
 - have slide text and customize button text
- 
 
-## Departments
-- hierarchical 
 
 ## Menu Builder
