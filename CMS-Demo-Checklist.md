@@ -207,7 +207,6 @@ Edit
 
 ## Slides
 - explain this is for the frontend homepage
-
 Edit
 - title
 - featured image (recommended size)
@@ -217,3 +216,18 @@ Edit
 
 
 ## Menu Builder
+- First explain all the menu locations
+-- demo from the frontend where each location is
+-- mention that you can assign a menu to a location (can assign the same menu to multiple locations, different location will support different levels of the menu [by levels meaning one level or two levels etc.], meaning it will look and behave different)
+Edit page
+- name (sometimes name would be used depending on the menu location, sometimes just for ref., show example maybe in footer)
+- slug
+- can also assign menu location
+- if menu has a translation and change the location from the translations edit view, both languages will change the location
+- how to add a menu item
+(showing the different options, 2 main: custom url and linking to a post type)
+-- using custom url, in that case you need a custom title and a custom url (it could be a fully
+-- linking to a post type, so if post type is selected you get more options, and depending on the post type you can link it to the post index page (you have explain what the index page is, show in frontend. some post types dont have an index page so you cant link it)
+-- after selecting  a post type, you can select a specific post, start typing to get the post
+-- adding a link class that would be if you had some custom css and you wanted to customize the link style (hint: you can use bootstrap utility classes if they want)
+-- link target (can make it open for an external link like new tab etc.)
