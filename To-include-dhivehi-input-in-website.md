@@ -8,4 +8,9 @@ Add this to the footer
 @endlocale
 ```
 
+Then add this to body tag
+```
+class="lang-{{ \App\Helpers\Translation\Enums\Languages::isRtl(app()->getLocale()) ? 'rtl' : 'ltr' }}"
+```
+
 And then add `lang` class to input element
