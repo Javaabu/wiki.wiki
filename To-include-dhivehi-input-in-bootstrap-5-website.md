@@ -14,3 +14,5 @@ class="lang-{{ \App\Helpers\Translation\Enums\Languages::isRtl(app()->getLocale(
 ```
 
 And then add `lang` class to input element
+
+usually you'd need _rtl.scss partial if not bootstrap 5 website (like in admin panel)
