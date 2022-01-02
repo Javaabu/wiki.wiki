@@ -4,6 +4,8 @@ Export the collection in v1 format and the environment. Then run the following c
 postmanerator -output=./doc.html -collection=$YOUR_PROJECT/postman/collection.json -environment=$YOUR_PROJECT/postman/environment.json
 ```
 
+Refer here to convert from version 2 to version 1 collections. https://ashiqf.com/tag/convert-postman-collection-from-v2-to-v1/ Postmanerator works well with only version 1.
+
 More information at https://github.com/aubm/postmanerator
 
 ## Notes
