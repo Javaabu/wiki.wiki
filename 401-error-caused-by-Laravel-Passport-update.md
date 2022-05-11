@@ -31,3 +31,6 @@ Replace the function with the identically-named function from `TokenGuard.php`:
         );
     }
 ```
+
+***UPDATE***
+The issue in Laravel Skeleton has since been [fixed](https://github.com/Javaabu/Laravel-Skeleton/commit/7b9a4bf43d8622aa779240a30c80a255f1936e12); therefore, new installs of Laravel Skeleton should not face this problem anymore.
