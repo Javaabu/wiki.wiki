@@ -2,7 +2,7 @@
 A public user is unable to properly access publicly-available APIs. The API fails in a `401` error which reads nothing more than `Unauthenticated`. 
 
 ### Possible Solution
-If there has been a recent switch to PHP 8.* in your system or repo, the error may be caused by an update in the Passport package's method signatures (see the end of this wiki).
+The error may arise after there has been a recent switch to PHP 8.* in your system or repo or if you've run a `composer update` recently, the error may be caused by an update in the Passport package's method signatures (see the end of this wiki).
 
 Check where the error is being thrown. 
 
