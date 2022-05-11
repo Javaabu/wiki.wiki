@@ -1,5 +1,5 @@
 ### Issue
-A recent update that was made to Laravel Passport may cause problems in existing repos that have either had `composer update` run on them or if their development environments have been updated to PHP 8.*. 
+A recent update that was made to Laravel Passport may cause problems in existing repos that have either had `composer update` run on them or had their development environments updated to PHP 8.*. 
 
 This may cause `401` errors on APIs, with the (mostly unhelpful) feedback of `Unauthenticated`. 
 
