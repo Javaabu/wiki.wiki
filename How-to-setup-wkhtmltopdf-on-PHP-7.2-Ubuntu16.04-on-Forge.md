@@ -35,21 +35,19 @@ Remove the package file you downloaded earlier.
 rm wkhtmltox_0.12.5-1.xenial_amd64.deb
 ```
 
-If you're required to install `libpng12-0`, follow the instructions given here https://www.linuxuprising.com/2018/05/fix-libpng12-0-missing-in-ubuntu-1804.html
-
-```bash
-wget https://launchpad.net/~ubuntu-security/+archive/ubuntu/ppa/+build/15108504/+files/libpng12-0_1.2.54-1ubuntu1.1_amd64.deb
-sudo dpkg -i libpng12-0_1.2.54-1ubuntu1.1_amd64.deb
-sudo apt install xfonts-75dpi xfonts-base
-sudo apt --fix-broken install
-```
-
 Install any required dependencies if prompted.
 
+You will need `xvfb` to actually run this on the server. Go ahead and install it.
+
+```
+sudo apt install xvfb
+```
+
+You can add the following variables to your environment file to be used in the project
 Also ensure that the wkhtmltopdf path is set as below in the .env file
 ```
-WKHTML_PDF_BINARY="/usr/local/bin/wkhtmltopdf"
-WKHTML_IMG_BINARY="/usr/local/bin/wkhtmltoimage"
+WKHTML_PDF_BINARY="xvfb-run /usr/local/bin/wkhtmltopdf"
+WKHTML_IMG_BINARY="xvfb-run /usr/local/bin/wkhtmltoimage"
 ```
 
 ## Thaana Rendering for Documents
