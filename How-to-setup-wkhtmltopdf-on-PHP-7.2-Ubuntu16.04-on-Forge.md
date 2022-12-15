@@ -28,7 +28,7 @@ After installing, it's a good idea to tell apt to fix any broken packages from t
 
 ```
 sudo apt-get install -f
-
+```
 Remove the package file you downloaded earlier.
 
 ```
