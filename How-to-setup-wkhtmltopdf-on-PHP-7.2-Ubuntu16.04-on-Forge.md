@@ -14,7 +14,24 @@ Install wkhtmltopdf from https://wkhtmltopdf.org/downloads.html. Use Ubuntu16 am
 ```
 wget https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.5/wkhtmltox_0.12.5-1.xenial_amd64.deb
 sudo dpkg -i wkhtmltox_0.12.5-1.xenial_amd64.deb
+```
+
+You will most likely get an error about `libpng12-0` and how it was not installed. To fix this, add this custom PPA and install the package manually.
+
+```
+sudo add-apt-repository ppa:linuxuprising/libpng12
+sudo apt update
+sudo apt install libpng12-0
+```
+
+After installing, it's a good idea to tell apt to fix any broken packages from the previous wkhtmltopdf install.
+
+```
 sudo apt-get install -f
+
+Remove the package file you downloaded earlier.
+
+```
 rm wkhtmltox_0.12.5-1.xenial_amd64.deb
 ```
 
